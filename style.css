@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #202638;
+  background: #f3f5fa;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 18px;
+}
+
+.container {
+  width: min(100%, 720px);
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #5266c5;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  letter-spacing: -0.04em;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+  color: #697386;
+}
+
+.panel, .comments-section {
+  padding: 24px;
+  border: 1px solid #e2e6ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgb(34 47 80 / 5%);
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.field {
+  margin-top: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 650;
+}
+
+label span, .hint {
+  color: #788196;
+  font-size: 0.86rem;
+  font-weight: 400;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #cfd5e2;
+  border-radius: 10px;
+  padding: 12px 14px;
+  color: inherit;
+  background: #fff;
+  font: inherit;
+}
+
+input:focus, textarea:focus {
+  outline: 3px solid rgb(82 102 197 / 18%);
+  border-color: #5266c5;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.hint {
+  margin: 6px 0 0;
+}
+
+.form-message {
+  min-height: 1.4em;
+  margin: 12px 0 4px;
+  color: #b42318;
+  font-size: 0.92rem;
+}
+
+.submit-button, .delete-button {
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px 18px;
+  color: white;
+  background: #5266c5;
+}
+
+.submit-button:hover {
+  background: #4053ad;
+}
+
+.submit-button:focus-visible, .delete-button:focus-visible {
+  outline: 3px solid #9aa8f0;
+  outline-offset: 2px;
+}
+
+.comments-section {
+  margin-top: 24px;
+}
+
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.counter {
+  color: #697386;
+  font-size: 0.92rem;
+}
+
+.counter strong {
+  color: #202638;
+}
+
+.comments-list {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comment-card {
+  padding: 16px;
+  border: 1px solid #e7eaf1;
+  border-radius: 12px;
+  background: #fbfcff;
+}
+
+.comment-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.comment-author {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+
+.comment-number {
+  margin-right: 7px;
+  color: #7a8498;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.comment-text {
+  margin: 12px 0 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  line-height: 1.5;
+}
+
+.delete-button {
+  flex: 0 0 auto;
+  padding: 7px 10px;
+  color: #a12c2c;
+  background: #fff0f0;
+  font-size: 0.85rem;
+}
+
+.delete-button:hover {
+  background: #ffe1e1;
+}
+
+.empty-state {
+  padding: 22px 12px;
+  color: #788196;
+  text-align: center;
+  border: 1px dashed #d7dce7;
+  border-radius: 12px;
+}
+
+footer {
+  padding: 24px 0 8px;
+  color: #929bad;
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  body { padding: 24px 12px; }
+  .panel, .comments-section { padding: 18px; }
+}
